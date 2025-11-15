@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+langdetect
+openai
+transformers>=4.0.0
+sentencepiece
+torch
+jinja2
